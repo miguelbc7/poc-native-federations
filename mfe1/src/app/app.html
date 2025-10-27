@@ -1,0 +1,27 @@
+<div class="mfe1-container">
+  <h1>Micro Frontend 1</h1>
+  <p>Esto es un componente de mfe1</p>
+  <p>Tu título: {{ title() }}</p>
+</div>
+
+<style>
+  .mfe1-container {
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .mfe1-container h1 {
+    margin: 0 0 10px 0;
+    font-size: 2rem;
+  }
+  
+  .mfe1-container p {
+    margin: 5px 0;
+    font-size: 1rem;
+  }
+</style>
+
+<router-outlet />
